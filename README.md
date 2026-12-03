@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/32849088/README.md)
 # Credit Score Classification
 
-Klasifikasi skor kredit pelanggan dengan Random Forest dan XGBoost, lengkap dengan hyperparameter tuning dan analisis feature importance. Dikerjakan oleh Samuel Christopher.
+Klasifikasi skor kredit pelanggan dengan Random Forest dan XGBoost, lengkap dengan hyperparameter tuning dan analisis feature importance.
 
 ## Isi Repositori
 
